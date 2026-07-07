@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">StudyMate</string>
+
+    <!-- Login -->
+    <string name="log_subtitle">Prijavi se na svoj nalog</string>
+    <string name="log_email">Email adresa</string>
+    <string name="log_password">Lozinka</string>
+    <string name="log_submit">Prijavi se</string>
+    <string name="log_register_text">Nemaš nalog? </string>
+    <string name="log_register">Registruj se</string>
+
+    <!-- Register -->
+    <string name="reg_title">Kreiraj nalog</string>
+    <string name="reg_subtitle">Popuni podatke ispod</string>
+    <string name="reg_name">Ime i prezime</string>
+    <string name="reg_email">Email adresa</string>
+    <string name="reg_password">Lozinka</string>
+    <string name="reg_confirm_password">Potvrdi lozinku</string>
+    <string name="reg_submit">Registruj se</string>
+    <string name="reg_login_text">Već imaš nalog? </string>
+    <string name="reg_login">Prijavi se</string>
+
+    <!-- Splash -->
+    <string name="splash_subtitle">Tvoj studentski pomoćnik</string>
+
+    <!-- Navigacija -->
+    <string name="nav_home">Početna</string>
+    <string name="nav_tasks">Zadaci</string>
+    <string name="nav_schedule">Raspored</string>
+    <string name="nav_other">Ostalo</string>
+    <string name="nav_profile">Profil</string>
+    <string name="nav_subjects">Predmeti</string>
+    <string name="nav_contacts">Kontakti</string>
+    <string name="nav_settings">Postavke</string>
+    <string name="nav_about">O aplikaciji</string>
+    <string name="nav_logout">Odjavi se</string>
+    <string name="nav_desc">Profilna slika</string>
+    <string name="nav_name">Ime Prezime</string>
+    <string name="nav_email">email@example.com</string>
+
+
+    <!-- Generalno -->
+    <string name="btn_save">Sačuvaj</string>
+    <string name="btn_cancel">Otkaži</string>
+    <string name="btn_delete">Obriši</string>
+    <string name="btn_edit">Uredi</string>
+    <string name="btn_add">Dodaj</string>
+
+    <!-- Dijalozi -->
+    <string name="dialog_delete_title">Potvrda brisanja</string>
+    <string name="dialog_delete_message">Da li si siguran da želiš obrisati ovu stavku?</string>
+    <string name="dialog_logout_title">Odjava</string>
+    <string name="dialog_logout_message">Da li se zaista želiš odjaviti?</string>
+
+    <string name="dialog_con_name">Ime i prezime</string>
+    <string name="dialog_con_subject">Predmet koji predaje</string>
+    <string name="dialog_con_email">Email adresa</string>
+
+    <string name="dialog_grade_grade">Ocjena (6–10)</string>
+    <string name="dialog_grade_desc">Napomena (opcionalno)</string>
+
+    <string name="dialog_pts_left">Preostalo bodova: 100</string>
+    <string name="dialog_pts_desc">Opis (npr. Kolokvijum 1, Projekat)</string>
+    <string name="dialog_pts_points">Broj bodova (0–100)</string>
+
+    <string name="dialog_sch_day">Dan</string>
+    <string name="dialog_sch_subject">Predmet</string>
+    <string name="dialog_sch_start">Početak</string>
+    <string name="dialog_sch_start_time">08:00</string>
+    <string name="dialog_sch_end">Kraj</string>
+    <string name="dialog_sch_end_time">10:00</string>
+    <string name="dialog_sch_choose">Odaberi</string>
+    <string name="dialog_sch_location">Sala (opciono)</string>
+
+    <string name="dialog_sub_subject_name">Naziv predmeta</string>
+    <string name="dialog_sub_professor_name">Ime profesora</string>
+    <string name="dialog_sub_semester">Semestar</string>
+
+    <string name="dialog_task_name">Naslov zadatka</string>
+    <string name="dialog_task_desc">Opis (opciono)</string>
+    <string name="dialog_task_due_by">Rok izvršenja</string>
+    <string name="dialog_task_no_date">Nije odabran datum</string>
+    <string name="dialog_task_choose_date">Odaberi datum</string>
+    <string name="dialog_task_priority">Prioritet</string>
+    <string name="dialog_task_priority_low">Nizak</string>
+    <string name="dialog_task_priority_middle">Srednji</string>
+    <string name="dialog_task_priority_high">Visok</string>
+
+    <string name="dialog_edit_name">Novo ime</string>
+
+    <!-- Fragmenti -->
+    <string name="con_query_hint">Pretraži kontakte…</string>
+    <string name="con_empty">Nema kontakata.\nKlikni + da dodaš profesora.</string>
+
+    <string name="day_empty">Nema predavanja ovaj dan.\nKlikni + da dodaš.</string>
+
+    <string name="home_hello">Zdravo!</string>
+    <string name="home_stats">Pregled</string>
+    <string name="home_zero">0</string>
+    <string name="home_tasks">Zadaci</string>
+    <string name="home_subjects">Predmeti</string>
+    <string name="home_grades">Ocjene</string>
+
+
+    <string name="prof_desc">Profilna slika</string>
+    <string name="prof_change">Promijeni sliku</string>
+    <string name="prof_name">Ime Prezime</string>
+    <string name="prof_email">email@example.com</string>
+    <string name="prof_stats">Statistike</string>
+    <string name="prof_zero">0</string>
+    <string name="prof_subjects">Predmeti</string>
+    <string name="prof_tasks">Zadaci</string>
+    <string name="prof_points">Unosi bodova</string>
+    <string name="prof_name_change">✏️  Promijeni ime</string>
+    <string name="prof_logout">🚪  Odjavi se</string>
+
+    <string name="sem_empty">Nema predmeta za ovaj semestar.\nKlikni + da dodaš predmet.</string>
+
+    <string name="subdet_subject_name">Naziv predmeta</string>
+    <string name="subdet_points">0 / 100</string>
+    <string name="subdet_points_text">Ukupno bodova</string>
+    <string name="subdet_grade">5</string>
+    <string name="subdet_grade_text">Trenutna ocjena</string>
+    <string name="subdet_final_grade_text">🔒 Zaključi ocjenu</string>
+    <string name="subdet_input_points_text">Uneseni bodovi</string>
+    <string name="subdet_empty">Još nema unesenih bodova.\nKlikni + da dodaš bodove.</string>
+
+    <string name="task_empty">Nema zadataka.\nKlikni + da dodaš novi zadatak.</string>
+
+    <!-- Items -->
+    <string name="item_con_desc">Profesor</string>
+    <string name="item_con_name">Ime Prezime</string>
+    <string name="item_con_subject">Naziv predmeta</string>
+    <string name="item_con_email">email@example.com</string>
+    <string name="item_con_send">Pošalji email</string>
+    <string name="item_con_edit">Uredi</string>
+    <string name="item_con_delete">Obriši</string>
+
+    <string name="item_grade_name">Kolokvijum 1</string>
+    <string name="item_grade_date">01.01.2026</string>
+    <string name="item_grade_points">30 bod.</string>
+
+    <string name="item_sch_time">08:00\n10:00</string>
+    <string name="item_sch_subject">Naziv predmeta</string>
+    <string name="item_sch_location">📍 Sala A1</string>
+
+    <string name="item_sub_desc">Predmet</string>
+    <string name="item_sub_name">Naziv predmeta</string>
+    <string name="item_sub_professor">Prof. Ime Prezime</string>
+    <string name="item_sub_points">0 / 100 bod.</string>
+    <string name="item_sub_points_current">Trenutno: 5</string>
+    <string name="item_sub_details">Detalji</string>
+
+    <string name="item_task_name">Naslov zadatka</string>
+    <string name="item_task_desc">Opis zadatka</string>
+    <string name="item_task_date">📅 01.01.2025</string>
+    <string name="item_task_priority">● Srednji</string>
+    <string name="item_task_edit">Uredi</string>
+    <string name="item_task_delete">Obriši</string>
+</resources>
